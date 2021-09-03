@@ -1,0 +1,1 @@
+Check it out, I have a Wiki to store ideas and conversations about my project
